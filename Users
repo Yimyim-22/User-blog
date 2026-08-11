@@ -1,0 +1,26 @@
+[
+  {
+    "email": "yimika@example.com",
+    "password": "Password123!"
+  },
+  {
+    "email": "david.johnson@gmail.com",
+    "password": "SecurePass456!"
+  },
+  {
+    "email": "amina.bello@yahoo.com",
+    "password": "Amina789@"
+  },
+  {
+    "email": "chinedu.okafor@outlook.com",
+    "password": "Chinedu321#"
+  },
+  {
+    "email": "grace.williams@hotmail.com",
+    "password": "Grace2026$"
+  },
+  {
+  "email": "oliver.martins@gmail.com",
+  "password": "Oliver2026!"
+}
+]
