@@ -81,12 +81,12 @@ app.get("/users/:id", async(req, res)=>{
 })
 
 app.get("/posts", async(req, res)=>{
-    const posts = await Post.find().populate("author", "-password")
+    const posts = await Post.find().populate("author")
     res.json(posts)
 })
 
 app.get("/posts/:id", async(req, res)=>{
-    const post = await Post.findById(req.params.id).populate("author", "-password")
+    const post = await Post.findById(req.params.id).populate("author")
 
     if (!post) {
         res.send("Post doesnt exist")
@@ -121,7 +121,7 @@ app.post("/users/register", userValidator, async(req, res)=>{
 })
 
 app.post("/users/login", async(req, res)=>{
-    const user = await User.findOne({email:req.body.email})
+    const user = await User.findOne({email:req.body.email}).select("+password")
     if (user == null) {
         return res.send('Cannot find user')
     }
